@@ -20,6 +20,12 @@ export const routes = {
   prepare: () => "/prepare",
   faq: () => "/faq",
   apply: () => "/apply",
+  // Legal pages required for payment-gateway (Razorpay) approval.
+  privacy: () => "/privacy-policy",
+  terms: () => "/terms-and-conditions",
+  refund: () => "/refund-policy",
+  shipping: () => "/shipping-policy",
+  contact: () => "/contact",
   /** Deep-links the apply form to a position so the picker starts pre-filled. */
   applyTo: (positionId: string) => `/apply?position=${encodeURIComponent(positionId)}`,
 } as const;

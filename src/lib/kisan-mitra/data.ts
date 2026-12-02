@@ -639,7 +639,7 @@ export const FOOTER_QUICK_LINKS = [
   { label_hi: "Coaching Centers", label_en: "Coaching Centers", label_mr: "प्रशिक्षण केंद्रे", href: "/prepare" },
   { label_hi: "Eligibility", label_en: "Eligibility", label_mr: "पात्रता", href: "/eligibility" },
   { label_hi: "FAQs", label_en: "FAQs", label_mr: "प्रश्नोत्तरे", href: "/faq" },
-  { label_hi: "Sampark Karein", label_en: "Contact Us", label_mr: "संपर्क करा", href: "https://wa.me/910000000000" },
+  { label_hi: "Sampark Karein", label_en: "Contact Us", label_mr: "संपर्क करा", href: "/contact" },
 ];
 
 export const FOOTER_SOCIAL = [
