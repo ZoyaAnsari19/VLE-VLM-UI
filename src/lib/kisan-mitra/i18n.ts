@@ -31,6 +31,7 @@ const hi = {
     hero_sub_bold: "apni dharti, apni pehchaan.",
     hero_cta1: "Abhi Apply Karein",
     hero_cta2: "Exam Pattern Dekhein",
+    hero_cta3: "App Download Karein (APK)",
 
     mission_kicker: "— 01 · MISSION",
     mission_title: "Kisan Mitra kya hai?",
@@ -466,6 +467,7 @@ const en: Dict = {
     hero_sub_bold: "your land, your identity.",
     hero_cta1: "Apply Now",
     hero_cta2: "See Exam Pattern",
+    hero_cta3: "Download App (APK)",
 
     mission_kicker: "— 01 · MISSION",
     mission_title: "What is Kisan Mitra?",
@@ -898,6 +900,7 @@ const mr: Dict = {
     hero_sub_bold: "आपली माती, आपली ओळख.",
     hero_cta1: "आता अर्ज करा",
     hero_cta2: "परीक्षा स्वरूप पहा",
+    hero_cta3: "अ‍ॅप डाउनलोड करा (APK)",
 
     mission_kicker: "— 01 · ध्येय",
     mission_title: "किसान मित्र म्हणजे काय?",

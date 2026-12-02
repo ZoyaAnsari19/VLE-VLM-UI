@@ -11,6 +11,7 @@ import { DIVISIONS, EXAMS, type ExamId } from './data';
 import { POSITIONS, DEPARTMENTS, getPosition } from './recruitment/data';
 import type { Lang } from './recruitment/types';
 import { tr } from './localized';
+import { routes } from './routes';
 
 const esc = (s: unknown) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
@@ -119,6 +120,7 @@ const STR = {
     s8_title: 'Fee Payment', s8_sub: 'KYC ho gaya — ab fee bharein.', s8_fee: 'Exam Fee', s8_discount: 'Scholarship / Waiver', s8_total: 'Dena hai', s8_pay: 'Bhugtaan Karein', s8_trust: 'Aapki fee ek escrow account mein securely jaati hai.',
     s9_title: 'Application Submitted!', s9_sub: 'Aapka application safal raha.', s9_id: 'Aapki Application ID', s9_dl: 'Application PDF Download Karein', s9_info: 'Updates aapke mobile/WhatsApp par milenge.', s9_info_exam: 'Admit card exam se ~1 hafta pehle issue hoga. Updates aapke mobile/WhatsApp par.', s9_again: 'Naya Application',
     err_required: 'Ye field zaroori hai', err_mobile: '10-digit mobile number daalein', err_otp: 'Sahi 6-digit OTP daalein', err_aadhaar: '12-digit Aadhaar number daalein', err_consent: 'Consent dena zaroori hai', err_pin: '6-digit pincode daalein', err_decl: 'Sabhi declarations accept karein', err_otp_first: 'Pehle OTP verify karein', err_kyc_first: 'Pehle Aadhaar verify karein', err_pay: 'Payment method chunein', err_position: 'Pehle position chunein',
+    legal_consent: 'Aage badhne par aap hamare {tnc} aur {privacy} se sehmat hote hain.',
     sending: 'Bhej rahe hain...', verifying: 'Verify ho raha hai...', paying: 'Process ho raha hai...', submitting: 'Submit ho raha hai...',
     cat_options: ['General', 'OBC', 'SC', 'ST', 'EWS'], yesno: ['Haan', 'Nahi'],
     gender_opts: ['Male', 'Female', 'Other'], qual_opts: ['10th', '12th', 'Graduate', 'Post-Graduate'],
@@ -147,6 +149,7 @@ const STR = {
     s8_title: 'Fee Payment', s8_sub: 'KYC done — now pay the fee.', s8_fee: 'Exam Fee', s8_discount: 'Scholarship / Waiver', s8_total: 'Payable', s8_pay: 'Pay Now', s8_trust: 'Your fee goes securely into an escrow account.',
     s9_title: 'Application Submitted!', s9_sub: 'Your application was successful.', s9_id: 'Your Application ID', s9_dl: 'Download Application PDF', s9_info: 'Updates will be sent to your mobile/WhatsApp.', s9_info_exam: 'Admit card will be issued ~1 week before exam. Updates on your mobile/WhatsApp.', s9_again: 'New Application',
     err_required: 'This field is required', err_mobile: 'Enter a 10-digit mobile number', err_otp: 'Enter a valid 6-digit OTP', err_aadhaar: 'Enter a 12-digit Aadhaar number', err_consent: 'Consent is required', err_pin: 'Enter a 6-digit pincode', err_decl: 'Accept all declarations', err_otp_first: 'Verify OTP first', err_kyc_first: 'Verify Aadhaar first', err_pay: 'Choose a payment method', err_position: 'Choose a position first',
+    legal_consent: 'By continuing you agree to our {tnc} and {privacy}.',
     sending: 'Sending...', verifying: 'Verifying...', paying: 'Processing...', submitting: 'Submitting...',
     cat_options: ['General', 'OBC', 'SC', 'ST', 'EWS'], yesno: ['Yes', 'No'],
     gender_opts: ['Male', 'Female', 'Other'], qual_opts: ['10th', '12th', 'Graduate', 'Post-Graduate'],
@@ -175,6 +178,7 @@ const STR = {
     s8_title: 'शुल्क भरणा', s8_sub: 'KYC पूर्ण झाले — आता शुल्क भरा.', s8_fee: 'परीक्षा शुल्क', s8_discount: 'शिष्यवृत्ती / सवलत', s8_total: 'भरायचे आहे', s8_pay: 'भरणा करा', s8_trust: 'तुमचे शुल्क एस्क्रो खात्यात सुरक्षितपणे जमा होते.',
     s9_title: 'अर्ज सादर झाला!', s9_sub: 'तुमचा अर्ज यशस्वीरित्या सादर झाला.', s9_id: 'तुमचा अर्ज क्रमांक', s9_dl: 'अर्जाची PDF डाउनलोड करा', s9_info: 'अद्यतने तुमच्या मोबाइल/WhatsApp वर मिळतील.', s9_info_exam: 'प्रवेशपत्र परीक्षेच्या सुमारे 1 आठवडा आधी दिले जाईल. अद्यतने तुमच्या मोबाइल/WhatsApp वर.', s9_again: 'नवीन अर्ज',
     err_required: 'हे क्षेत्र आवश्यक आहे', err_mobile: '10 अंकी मोबाइल क्रमांक टाका', err_otp: 'बरोबर 6 अंकी OTP टाका', err_aadhaar: '12 अंकी आधार क्रमांक टाका', err_consent: 'संमती देणे आवश्यक आहे', err_pin: '6 अंकी पिन कोड टाका', err_decl: 'सर्व घोषणा स्वीकारा', err_otp_first: 'आधी OTP पडताळा', err_kyc_first: 'आधी आधार पडताळा', err_pay: 'भरणा पद्धत निवडा', err_position: 'आधी पद निवडा',
+    legal_consent: 'पुढे जाऊन तुम्ही आमच्या {tnc} आणि {privacy} शी सहमत आहात.',
     sending: 'पाठवत आहोत...', verifying: 'पडताळत आहोत...', paying: 'प्रक्रिया सुरू आहे...', submitting: 'सादर करत आहोत...',
     cat_options: ['खुला', 'ओबीसी', 'अनुसूचित जाती', 'अनुसूचित जमाती', 'ईडब्ल्यूएस'], yesno: ['होय', 'नाही'],
     gender_opts: ['पुरुष', 'स्त्री', 'इतर'], qual_opts: ['10वी', '12वी', 'पदवीधर', 'पदव्युत्तर'],
@@ -246,6 +250,14 @@ function radioField(id: string, labelKey: string, value: string, options: string
   </div>`;
 }
 
+function legalConsentHTML() {
+  const link = (href: string, label: string) => `<a href="${href}" target="_blank" rel="noopener">${label}</a>`;
+  const text = s().legal_consent
+    .replace('{tnc}', link(routes.terms(), 'Terms & Conditions'))
+    .replace('{privacy}', link(routes.privacy(), 'Privacy Policy'));
+  return `<p class="legal-consent">${text}</p>`;
+}
+
 function stepHTML() {
   const L = s();
   const name = stepName();
@@ -278,7 +290,8 @@ function stepHTML() {
       </div>
       <div id="otpVerified" style="margin-top:14px;${formState.otpVerified ? '' : 'display:none'}">
         <span class="verified-badge">${ICON.check} ${L.s1_verified}</span>
-      </div>`;
+      </div>
+      ${legalConsentHTML()}`;
   }
 
   if (name === 'kyc') {
@@ -417,7 +430,8 @@ function stepHTML() {
         ${methods.map(m => `<div class="pay-opt ${formState.payMethod === m ? 'selected' : ''}" data-pay="${m}">${m}</div>`).join('')}
       </div>
       <div class="field" id="field_pay"><div class="err">${L.err_pay}</div></div>
-      <button class="btn btn-saffron btn-block" id="payNow">${L.s8_pay} ₹${total}</button>
+      ${legalConsentHTML()}
+      <button class="btn btn-saffron btn-block" id="payNow" style="margin-top:14px">${L.s8_pay} ₹${total}</button>
       <div class="trust-line">${ICON.lock} ${L.s8_trust}</div>`;
   }
 

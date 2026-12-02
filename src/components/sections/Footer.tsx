@@ -9,6 +9,7 @@ import {
 } from "@/lib/kisan-mitra/data";
 import { useLang } from "@/components/LangProvider";
 import { Icon } from "@/components/Icon";
+import { LEGAL_LINKS } from "@/lib/kisan-mitra/business";
 import { homeAnchors } from "@/lib/kisan-mitra/routes";
 import { tr } from "@/lib/kisan-mitra/localized";
 
@@ -117,6 +118,14 @@ export function Footer() {
             {t.footer_newsletter_thanks}
           </p>
         </div>
+
+        <nav className="footer-legal-links" aria-label="Legal">
+          {LEGAL_LINKS.map((l) => (
+            <a href={l.path} key={l.path}>
+              {l.title}
+            </a>
+          ))}
+        </nav>
 
         <div className="footer-legal">
           © 2026 Kisan Mitra Ecosystem · Argus / RKF Strategic Initiative · {t.footer_legal}

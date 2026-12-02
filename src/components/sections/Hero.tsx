@@ -6,6 +6,7 @@ import { useCountUp, useInView } from "@/components/useCountUp";
 import { Icon } from "@/components/Icon";
 import { Reveal } from "@/components/Reveal";
 import { tr } from "@/lib/kisan-mitra/localized";
+import { APP_APK_URL } from "@/lib/kisan-mitra/site";
 
 /**
  * One hero stat. Stats with a `display` string (e.g. a salary range) are shown
@@ -57,6 +58,10 @@ export function Hero() {
               <a href="#exams" className="btn btn-outline">
                 <Icon name="fileText" />
                 {t.hero_cta2}
+              </a>
+              <a href={APP_APK_URL} download className="btn btn-saffron" rel="noopener">
+                <Icon name="download" />
+                {t.hero_cta3}
               </a>
             </div>
           </Reveal>

@@ -255,7 +255,7 @@ section { padding: clamp(56px, 9vw, 110px) 0; position: relative; }
 .hero-sub { font-size: 19px; color: var(--ink-soft); max-width: 540px; margin-bottom: 28px; }
 .hero-sub b { color: var(--ink); font-weight: 800; }
 .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
-.hero-ctas .btn-outline svg { width: 18px; height: 18px; }
+.hero-ctas .btn-outline svg, .hero-ctas .btn-saffron svg { width: 18px; height: 18px; }
 
 /* vikas card */
 .hero-vikas-card {
@@ -1247,6 +1247,9 @@ table.tbl tr:nth-child(even) td { background: var(--bg-paper); }
 .footer li { padding: 0; }
 .footer a { color: rgba(255,255,255,0.86); text-decoration: none; }
 .footer a:hover { color: #fff; }
+.footer-legal-links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 36px; font-size: 14px; font-weight: 600; }
+.footer-legal-links a { color: rgba(255,255,255,0.86); text-decoration: none; padding: 4px 0; }
+.footer-legal-links a:hover { color: var(--gold); text-decoration: underline; }
 .footer-legal { margin-top: 40px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.16); font-size: 13.5px; color: rgba(255,255,255,0.66); }
 @media (max-width: 800px) { .footer-grid { grid-template-columns: 1fr; gap: 28px; } }
 
@@ -1973,4 +1976,42 @@ table.tbl thead tr:first-child th:last-child { border-top-right-radius: 15px; }
 @media (max-width: 640px) {
   .elig-role-salary { margin-left: auto; }
   .elig-role-title { flex-basis: 100%; }
+}
+
+/* ============================================================
+   LEGAL / POLICY PAGES  (/privacy-policy, /terms-and-conditions, /refund-policy,
+   /shipping-policy, /contact) and the "By continuing you agree…" line
+   ============================================================ */
+.footer-legal-links + .footer-legal { margin-top: 18px; }
+
+.legal-head { padding-bottom: clamp(8px, 2vw, 16px); }
+.legal-head-copy { max-width: 760px; }
+.legal-head-copy .h2 { margin: 16px 0 12px; color: var(--green-forest); }
+.legal-intro { margin: 0 0 8px; color: var(--ink-soft); font-size: 18px; line-height: 1.6; }
+.legal-updated { margin: 0; color: var(--ink-soft); font-size: 14px; font-weight: 600; }
+
+.legal-section { padding: clamp(16px, 3vw, 28px) 0 clamp(56px, 7vw, 88px); }
+.legal-doc { max-width: 760px; font-size: 16.5px; line-height: 1.75; color: var(--ink); overflow-wrap: anywhere; }
+.legal-block { padding: 0; margin: 0 0 32px; } /* beats the global section{} padding */
+.legal-block h2 { margin: 0 0 12px; font-size: clamp(20px, 3vw, 24px); line-height: 1.3; font-weight: 700; color: var(--green-forest); }
+.legal-block p { margin: 0 0 14px; }
+.legal-block ul { margin: 0 0 14px; padding-left: 22px; }
+.legal-block li { margin: 0 0 8px; }
+.legal-block a { color: var(--green-forest); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.legal-block a:hover { color: var(--saffron); }
+
+.legal-details { display: grid; grid-template-columns: minmax(130px, 200px) 1fr; gap: 0; margin: 0 0 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--card-white); overflow: hidden; }
+.legal-details dt, .legal-details dd { margin: 0; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+.legal-details dt { font-weight: 700; font-size: 14.5px; color: var(--ink-soft); background: var(--bg-paper); }
+.legal-details dt:last-of-type, .legal-details dd:last-of-type { border-bottom: 0; }
+
+.legal-consent { margin: 14px 0 0; font-size: 13px; line-height: 1.55; color: var(--ink-soft); }
+.legal-consent a { color: var(--green-forest); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+
+@media (max-width: 640px) {
+  .legal-doc { font-size: 16px; }
+  .legal-details { grid-template-columns: 1fr; }
+  .legal-details dt { border-bottom: 0; padding-bottom: 4px; }
+  .legal-details dd { padding-top: 4px; }
+  .footer-legal-links { flex-direction: column; gap: 4px; }
 }
