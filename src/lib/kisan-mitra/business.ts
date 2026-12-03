@@ -8,38 +8,46 @@
 // ============================================================
 import { routes } from "./routes";
 
+// Support and the Grievance Officer currently share one person's contact details.
+const SUPPORT_EMAIL = "ansarisajid592@gmail.com";
+const SUPPORT_PHONE = "+91 9270000372";
+
 export const BUSINESS = {
   /** Public product name, as used across the site. */
-  appName: "Kisan Mitra",
+  appName: "Exam App",
   legalName: "[BUSINESS LEGAL NAME]",
   registeredAddress: "Zara Palace, Wadala Gaon, Nashik",
   /** Fill in whichever applies; leave the other as the placeholder or remove the row on the contact page. */
   gstin: "[GSTIN, if registered]",
   cin: "[CIN, if a company]",
-  supportEmail: "[SUPPORT EMAIL]",
-  supportPhone: "[SUPPORT PHONE]",
-  supportHours: "[SUPPORT HOURS, e.g. Mon–Sat, 10:00 AM – 6:00 PM IST]",
+  supportEmail: SUPPORT_EMAIL,
+  supportPhone: SUPPORT_PHONE,
+  supportHours: "Monday to Saturday, 10:00 AM – 6:00 PM IST",
   grievanceOfficer: {
     name: "Sajid Ansari",
     designation: "Technical Head",
-    email: "ansarisajid592@gmail.com",
-    phone: "+91 9270000372",
+    email: SUPPORT_EMAIL,
+    phone: SUPPORT_PHONE,
     responseTime: "We respond within 24 hours of receiving your complaint.",
   },
   /** City whose courts have jurisdiction (Terms & Conditions). */
-  jurisdictionCity: "[CITY]",
+  jurisdictionCity: "Nashik",
   /** How long personal data is kept (Privacy Policy). */
-  dataRetention: "[DATA RETENTION PERIOD]",
+  dataRetention: "6 months",
   /** Time within which digital items / application status become available (Shipping Policy). */
-  deliveryTime: "[N hours]",
+  deliveryTime: "1 hour",
   /** Time within which an approved refund reaches the customer (Refund Policy). */
-  refundTime: "[N working days]",
-  /** Where refund requests go. Falls back to the support email unless a separate address is set. */
-  refundEmail: "[REFUND REQUEST EMAIL]",
+  refundTime: "5–7 working days",
+  /** How long after payment a refund / cancellation request can be made (Refund Policy). */
+  refundRequestWindow: "7 days",
+  /** Time within which we reply to a refund request with a decision (Refund Policy). */
+  refundResponseTime: "3 working days",
+  /** Where refund requests go. Same as the support email; set a separate address here if that changes. */
+  refundEmail: SUPPORT_EMAIL,
 } as const;
 
 /** Shown at the top of every legal page. Update when any legal page's text changes. */
-export const LEGAL_LAST_UPDATED = "2 December 2026";
+export const LEGAL_LAST_UPDATED = "3 December 2026";
 
 export interface LegalPageMeta {
   path: string;
