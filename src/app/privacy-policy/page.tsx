@@ -37,26 +37,26 @@ export default function PrivacyPolicyPage() {
         <p>Depending on what you use, we collect the following:</p>
         <ul>
           <li>
-            <strong>Identity and contact details:</strong> name, mobile number, email address, date of birth, gender,
+            <strong>Identity and contact details:</strong>{" "}name, mobile number, email address, date of birth, gender,
             father&rsquo;s / mother&rsquo;s name and address.
           </li>
           <li>
-            <strong>Identity verification:</strong> Aadhaar details, only to the extent needed to verify your identity and
+            <strong>Identity verification:</strong>{" "}Aadhaar details, only to the extent needed to verify your identity and
             in masked form wherever possible.
           </li>
           <li>
-            <strong>Eligibility details:</strong> educational qualification, category and category certificate, and
+            <strong>Eligibility details:</strong>{" "}educational qualification, category and category certificate, and
             disability (PwD) information where you choose to provide it.
           </li>
           <li>
-            <strong>Documents you upload:</strong> photograph, signature, certificates and other supporting documents.
+            <strong>Documents you upload:</strong>{" "}photograph, signature, certificates and other supporting documents.
           </li>
           <li>
-            <strong>Payment details:</strong> amount paid, payment reference / UTR number and payment screenshot. We do not
+            <strong>Payment details:</strong>{" "}amount paid, payment reference / UTR number and payment screenshot. We do not
             store your card number, CVV, UPI PIN or net-banking password.
           </li>
           <li>
-            <strong>Technical data:</strong> device and browser type, IP address and basic usage data, collected through
+            <strong>Technical data:</strong>{" "}device and browser type, IP address and basic usage data, collected through
             cookies and similar technologies (see section 9).
           </li>
         </ul>
@@ -84,32 +84,33 @@ export default function PrivacyPolicyPage() {
       <LegalSection title="4. Who we share it with">
         <ul>
           <li>
-            <strong>Payment processor:</strong> when online payments go live, with Razorpay Software Private Limited so it
+            <strong>Payment processor:</strong>{" "}when online payments go live, with Razorpay Software Private Limited so it
             can process your payment. Razorpay handles card, UPI and net-banking details under its own privacy policy.
           </li>
           <li>
-            <strong>Exam conducting body / recruiting authority:</strong> only where required to process your application.
+            <strong>Exam conducting body / recruiting authority:</strong>{" "}only where required to process your application.
           </li>
           <li>
-            <strong>Service providers</strong> that help us run the service, such as SMS / OTP, hosting and storage
+            <strong>Service providers</strong>{" "}that help us run the service, such as SMS / OTP, hosting and storage
             providers, who may use the data only on our instructions.
           </li>
           <li>
-            <strong>Government, courts and law-enforcement agencies:</strong> when we are required to do so by law or a
+            <strong>Government, courts and law-enforcement agencies:</strong>{" "}when we are required to do so by law or a
             lawful order.
           </li>
         </ul>
         <p>
-          [CONFIRM BEFORE PUBLISHING: We do not sell your personal data to anyone.] We do not share your data with anyone
+          We do not sell your personal data to anyone. We do not share your data with anyone
           for their own marketing without your consent.
         </p>
       </LegalSection>
 
       <LegalSection title="5. How long we keep your data">
         <p>
-          We keep your personal data for {BUSINESS.dataRetention}, or for as long as it is needed for the purposes in
-          section 3 and to meet legal, accounting and dispute-resolution requirements. After that we delete it or make it
-          anonymous.
+          If you are not selected, we delete your personal data {BUSINESS.dataRetention} after your application process
+          ends. Where the law requires us to keep certain records, such as payment and accounting records, and for
+          selected candidates, we keep the data for as long as it is needed for the purposes in section 3 and to meet
+          legal and dispute-resolution requirements. After that we delete it or make it anonymous.
         </p>
       </LegalSection>
 

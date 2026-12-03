@@ -29,10 +29,19 @@ export default function ContactPage() {
           <dd>{BUSINESS.appName}</dd>
           <dt>Registered address</dt>
           <dd>{BUSINESS.registeredAddress}</dd>
-          <dt>GSTIN</dt>
-          <dd>{BUSINESS.gstin}</dd>
-          <dt>CIN</dt>
-          <dd>{BUSINESS.cin}</dd>
+          {/* GSTIN / CIN are shown only once they are filled in (see business.ts). */}
+          {!BUSINESS.gstin.startsWith("[") && (
+            <>
+              <dt>GSTIN</dt>
+              <dd>{BUSINESS.gstin}</dd>
+            </>
+          )}
+          {!BUSINESS.cin.startsWith("[") && (
+            <>
+              <dt>CIN</dt>
+              <dd>{BUSINESS.cin}</dd>
+            </>
+          )}
         </dl>
       </LegalSection>
 

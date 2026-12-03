@@ -53,7 +53,7 @@ export default function TermsPage() {
         </ul>
         <p>
           If any information or document turns out to be false or incomplete, your application may be rejected or cancelled,
-          and fees already paid may not be refunded (see our <a href={routes.refund()}>Refund Policy</a>).
+          and any refund will be decided as set out in our <a href={routes.refund()}>Cancellation &amp; Refund Policy</a>.
         </p>
       </LegalSection>
 
@@ -71,12 +71,12 @@ export default function TermsPage() {
 
       <LegalSection title="6. Fees and prices">
         <ul>
-          <li>All amounts are in Indian Rupees (INR). [CONFIRM: are prices inclusive or exclusive of GST / other charges?]</li>
+          <li>All amounts are in Indian Rupees (INR) and are shown without GST.</li>
           <li>
-            <strong>Application / form fee:</strong> the fee shown for an exam is paid when you submit your application.
+            <strong>Application / form fee:</strong>{" "}the fee shown for an exam is paid when you submit your application.
           </li>
           <li>
-            <strong>Study material:</strong> each item is priced on its page and is charged when you buy it.
+            <strong>Study material:</strong>{" "}each item is priced on its page and is charged when you buy it.
           </li>
           <li>
             Your application moves forward only after we have verified your payment. Until then it stays pending.

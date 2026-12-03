@@ -2015,3 +2015,22 @@ table.tbl thead tr:first-child th:last-child { border-top-right-radius: 15px; }
   .legal-details dd { padding-top: 4px; }
   .footer-legal-links { flex-direction: column; gap: 4px; }
 }
+
+/* Refund policy: sub-headings and the summary table (cards on phones) */
+.legal-block h3 { margin: 22px 0 8px; font-size: 18px; line-height: 1.35; font-weight: 700; color: var(--ink); }
+.legal-table-wrap { margin: 0 0 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--card-white); overflow: hidden; }
+.legal-table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.55; }
+.legal-table th, .legal-table td { padding: 12px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.legal-table thead th { background: var(--bg-paper); font-size: 13.5px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-soft); }
+.legal-table tbody th { width: 38%; font-weight: 700; color: var(--ink); background: var(--bg-cream); }
+.legal-table tbody tr:last-child th, .legal-table tbody tr:last-child td { border-bottom: 0; }
+
+@media (max-width: 640px) {
+  .legal-table-wrap { border: 0; background: transparent; border-radius: 0; }
+  .legal-table thead { display: none; }
+  .legal-table, .legal-table tbody, .legal-table tr, .legal-table th, .legal-table td { display: block; width: 100%; }
+  .legal-table tr { margin: 0 0 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--card-white); overflow: hidden; }
+  .legal-table tbody th { width: 100%; border-bottom: 1px solid var(--line); }
+  .legal-table td { border-bottom: 0; }
+  .legal-table td::before { content: attr(data-label); display: block; margin-bottom: 2px; font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-soft); }
+}

@@ -117,10 +117,11 @@ const STR = {
     s6_title: 'Document Upload', s6_sub: 'Apne documents upload karein (image/PDF).',
     s7_title: 'Declaration & Review', s7_sub: 'Apni jaankari check karein aur declare karein.',
     s7_edit: 'Edit', s7_d1: 'Sabhi jaankari sahi hai. Galat jaankari par mera application reject ho sakta hai.', s7_d2: 'Main sach bataane ki ghoshna karta/karti hoon.', s7_d3: 'Terms & Conditions + Privacy (DPDP) consent — data encrypted, 6 mahine baad delete agar select nahi hue.',
-    s8_title: 'Fee Payment', s8_sub: 'KYC ho gaya — ab fee bharein.', s8_fee: 'Exam Fee', s8_discount: 'Scholarship / Waiver', s8_total: 'Dena hai', s8_pay: 'Bhugtaan Karein', s8_trust: 'Aapki fee ek escrow account mein securely jaati hai.',
+    s8_title: 'Fee Payment', s8_sub: 'KYC ho gaya — ab fee bharein.', s8_fee: 'Exam Fee', s8_discount: 'Scholarship / Waiver', s8_total: 'Dena hai', s8_pay: 'Bhugtaan Karein', s8_trust: 'Hamari team verify karne ke baad aapka payment confirm hota hai.',
     s9_title: 'Application Submitted!', s9_sub: 'Aapka application safal raha.', s9_id: 'Aapki Application ID', s9_dl: 'Application PDF Download Karein', s9_info: 'Updates aapke mobile/WhatsApp par milenge.', s9_info_exam: 'Admit card exam se ~1 hafta pehle issue hoga. Updates aapke mobile/WhatsApp par.', s9_again: 'Naya Application',
     err_required: 'Ye field zaroori hai', err_mobile: '10-digit mobile number daalein', err_otp: 'Sahi 6-digit OTP daalein', err_aadhaar: '12-digit Aadhaar number daalein', err_consent: 'Consent dena zaroori hai', err_pin: '6-digit pincode daalein', err_decl: 'Sabhi declarations accept karein', err_otp_first: 'Pehle OTP verify karein', err_kyc_first: 'Pehle Aadhaar verify karein', err_pay: 'Payment method chunein', err_position: 'Pehle position chunein',
     legal_consent: 'Aage badhne par aap hamare {tnc} aur {privacy} se sehmat hote hain.',
+    refund_note: 'Payment se pehle hamari {refund} padh lein.',
     sending: 'Bhej rahe hain...', verifying: 'Verify ho raha hai...', paying: 'Process ho raha hai...', submitting: 'Submit ho raha hai...',
     cat_options: ['General', 'OBC', 'SC', 'ST', 'EWS'], yesno: ['Haan', 'Nahi'],
     gender_opts: ['Male', 'Female', 'Other'], qual_opts: ['10th', '12th', 'Graduate', 'Post-Graduate'],
@@ -146,10 +147,11 @@ const STR = {
     s6_title: 'Document Upload', s6_sub: 'Upload your documents (image/PDF).',
     s7_title: 'Declaration & Review', s7_sub: 'Check your details and declare.',
     s7_edit: 'Edit', s7_d1: 'All information is correct. False information may lead to rejection.', s7_d2: 'I declare that the information I have provided is truthful.', s7_d3: 'Terms & Conditions + Privacy (DPDP) consent — data encrypted, deleted after 6 months if not selected.',
-    s8_title: 'Fee Payment', s8_sub: 'KYC done — now pay the fee.', s8_fee: 'Exam Fee', s8_discount: 'Scholarship / Waiver', s8_total: 'Payable', s8_pay: 'Pay Now', s8_trust: 'Your fee goes securely into an escrow account.',
+    s8_title: 'Fee Payment', s8_sub: 'KYC done — now pay the fee.', s8_fee: 'Exam Fee', s8_discount: 'Scholarship / Waiver', s8_total: 'Payable', s8_pay: 'Pay Now', s8_trust: 'Your payment is confirmed after our team verifies it.',
     s9_title: 'Application Submitted!', s9_sub: 'Your application was successful.', s9_id: 'Your Application ID', s9_dl: 'Download Application PDF', s9_info: 'Updates will be sent to your mobile/WhatsApp.', s9_info_exam: 'Admit card will be issued ~1 week before exam. Updates on your mobile/WhatsApp.', s9_again: 'New Application',
     err_required: 'This field is required', err_mobile: 'Enter a 10-digit mobile number', err_otp: 'Enter a valid 6-digit OTP', err_aadhaar: 'Enter a 12-digit Aadhaar number', err_consent: 'Consent is required', err_pin: 'Enter a 6-digit pincode', err_decl: 'Accept all declarations', err_otp_first: 'Verify OTP first', err_kyc_first: 'Verify Aadhaar first', err_pay: 'Choose a payment method', err_position: 'Choose a position first',
     legal_consent: 'By continuing you agree to our {tnc} and {privacy}.',
+    refund_note: 'Please read our {refund} before you pay.',
     sending: 'Sending...', verifying: 'Verifying...', paying: 'Processing...', submitting: 'Submitting...',
     cat_options: ['General', 'OBC', 'SC', 'ST', 'EWS'], yesno: ['Yes', 'No'],
     gender_opts: ['Male', 'Female', 'Other'], qual_opts: ['10th', '12th', 'Graduate', 'Post-Graduate'],
@@ -175,10 +177,11 @@ const STR = {
     s6_title: 'कागदपत्रे अपलोड', s6_sub: 'आपली कागदपत्रे अपलोड करा (इमेज/PDF).',
     s7_title: 'घोषणा आणि पुनरावलोकन', s7_sub: 'आपली माहिती तपासा आणि घोषणा करा.',
     s7_edit: 'बदला', s7_d1: 'सर्व माहिती बरोबर आहे. चुकीच्या माहितीमुळे माझा अर्ज नाकारला जाऊ शकतो.', s7_d2: 'मी खरी माहिती दिल्याची घोषणा करतो/करते.', s7_d3: 'अटी व शर्ती + गोपनीयता (DPDP) संमती — डेटा एन्क्रिप्टेड, निवड न झाल्यास 6 महिन्यांनंतर हटवला जाईल.',
-    s8_title: 'शुल्क भरणा', s8_sub: 'KYC पूर्ण झाले — आता शुल्क भरा.', s8_fee: 'परीक्षा शुल्क', s8_discount: 'शिष्यवृत्ती / सवलत', s8_total: 'भरायचे आहे', s8_pay: 'भरणा करा', s8_trust: 'तुमचे शुल्क एस्क्रो खात्यात सुरक्षितपणे जमा होते.',
+    s8_title: 'शुल्क भरणा', s8_sub: 'KYC पूर्ण झाले — आता शुल्क भरा.', s8_fee: 'परीक्षा शुल्क', s8_discount: 'शिष्यवृत्ती / सवलत', s8_total: 'भरायचे आहे', s8_pay: 'भरणा करा', s8_trust: 'आमची टीम पडताळणी केल्यानंतर तुमचे पेमेंट निश्चित होते.',
     s9_title: 'अर्ज सादर झाला!', s9_sub: 'तुमचा अर्ज यशस्वीरित्या सादर झाला.', s9_id: 'तुमचा अर्ज क्रमांक', s9_dl: 'अर्जाची PDF डाउनलोड करा', s9_info: 'अद्यतने तुमच्या मोबाइल/WhatsApp वर मिळतील.', s9_info_exam: 'प्रवेशपत्र परीक्षेच्या सुमारे 1 आठवडा आधी दिले जाईल. अद्यतने तुमच्या मोबाइल/WhatsApp वर.', s9_again: 'नवीन अर्ज',
     err_required: 'हे क्षेत्र आवश्यक आहे', err_mobile: '10 अंकी मोबाइल क्रमांक टाका', err_otp: 'बरोबर 6 अंकी OTP टाका', err_aadhaar: '12 अंकी आधार क्रमांक टाका', err_consent: 'संमती देणे आवश्यक आहे', err_pin: '6 अंकी पिन कोड टाका', err_decl: 'सर्व घोषणा स्वीकारा', err_otp_first: 'आधी OTP पडताळा', err_kyc_first: 'आधी आधार पडताळा', err_pay: 'भरणा पद्धत निवडा', err_position: 'आधी पद निवडा',
     legal_consent: 'पुढे जाऊन तुम्ही आमच्या {tnc} आणि {privacy} शी सहमत आहात.',
+    refund_note: 'पैसे भरण्यापूर्वी आमचे {refund} वाचा.',
     sending: 'पाठवत आहोत...', verifying: 'पडताळत आहोत...', paying: 'प्रक्रिया सुरू आहे...', submitting: 'सादर करत आहोत...',
     cat_options: ['खुला', 'ओबीसी', 'अनुसूचित जाती', 'अनुसूचित जमाती', 'ईडब्ल्यूएस'], yesno: ['होय', 'नाही'],
     gender_opts: ['पुरुष', 'स्त्री', 'इतर'], qual_opts: ['10वी', '12वी', 'पदवीधर', 'पदव्युत्तर'],
@@ -250,12 +253,15 @@ function radioField(id: string, labelKey: string, value: string, options: string
   </div>`;
 }
 
-function legalConsentHTML() {
+function legalConsentHTML(withRefund = false) {
   const link = (href: string, label: string) => `<a href="${href}" target="_blank" rel="noopener">${label}</a>`;
   const text = s().legal_consent
     .replace('{tnc}', link(routes.terms(), 'Terms & Conditions'))
     .replace('{privacy}', link(routes.privacy(), 'Privacy Policy'));
-  return `<p class="legal-consent">${text}</p>`;
+  const refund = withRefund
+    ? ` ${s().refund_note.replace('{refund}', link(routes.refund(), 'Cancellation & Refund Policy'))}`
+    : '';
+  return `<p class="legal-consent">${text}${refund}</p>`;
 }
 
 function stepHTML() {
@@ -419,7 +425,7 @@ function stepHTML() {
     const disc = discountFor();
     const discAmt = Math.round(fee * disc);
     const total = fee - discAmt;
-    const methods = ['UPI', 'Card', 'Netbanking'];
+    const methods = ['UPI', 'Bank Transfer'];
     return `<h3 class="h3">${L.s8_title}</h3><p class="step-sub">${L.s8_sub}</p>
       <div class="fee-summary">
         <div class="fee-row"><span>${L.s8_fee}</span><span class="${disc ? 'strike' : ''}">₹${fee}</span></div>
@@ -430,7 +436,7 @@ function stepHTML() {
         ${methods.map(m => `<div class="pay-opt ${formState.payMethod === m ? 'selected' : ''}" data-pay="${m}">${m}</div>`).join('')}
       </div>
       <div class="field" id="field_pay"><div class="err">${L.err_pay}</div></div>
-      ${legalConsentHTML()}
+      ${legalConsentHTML(true)}
       <button class="btn btn-saffron btn-block" id="payNow" style="margin-top:14px">${L.s8_pay} ₹${total}</button>
       <div class="trust-line">${ICON.lock} ${L.s8_trust}</div>`;
   }
