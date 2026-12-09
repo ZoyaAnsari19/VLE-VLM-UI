@@ -718,10 +718,10 @@ function downloadPdf() {
     ['Pincode', formState.pincode], ['Qualification', formState.qualification], ['Stream', formState.stream], ['Year', formState.passYear]
   ] as [string, string][]).map(r => `<tr><td style="padding:8px;border:1px solid #ddd;color:#555">${r[0]}</td><td style="padding:8px;border:1px solid #ddd;font-weight:700">${esc(r[1] || '')}</td></tr>`).join('');
   w.document.write(`<html><head><title>${formState.appId}</title></head><body style="font-family:sans-serif;max-width:700px;margin:30px auto;padding:20px">
-    <h1 style="color:#1B4D3E">Kisan Mitra Bharti Pariksha 2026</h1>
+    <h1 style="color:#1B4D3E">Kisan Sathi Bharti Pariksha 2026</h1>
     <p style="color:#777">Application Acknowledgement</p>
     <table style="width:100%;border-collapse:collapse">${rows}</table>
-    <p style="margin-top:20px;color:#777;font-size:13px">Kisan Mitra is an Argus / RKF Strategic Initiative — a private rural-development program.</p>
+    <p style="margin-top:20px;color:#777;font-size:13px">Kisan Sathi is an Argus / RKF Strategic Initiative — a private rural-development program.</p>
     <script>window.onload=function(){window.print();}<\/script></body></html>`);
   w.document.close();
 }

@@ -17,12 +17,12 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
   const exam = getExam(slug);
-  if (!exam) return { title: "Exam not found — Kisan Mitra" };
+  if (!exam) return { title: "Exam not found — Kisan Sathi" };
 
   const roles = getPositionsByExam(slug)
     .map((p) => p.title_en)
     .join(", ");
-  const title = `${exam.name_en} — Pattern, Syllabus & Fee | Kisan Mitra Bharti Pariksha 2026`;
+  const title = `${exam.name_en} — Pattern, Syllabus & Fee | Kisan Sathi Bharti Pariksha 2026`;
   const description = `${exam.name_en}: ${exam.duration_en}, ${exam.questions_en}. Qualifying ${exam.qualifying}, fee ₹${exam.fee}. Recruits for ${roles}.`;
 
   return {

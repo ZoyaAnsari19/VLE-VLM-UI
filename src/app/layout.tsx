@@ -12,7 +12,7 @@ const ogImage = {
   url: ogImagePath,
   width: 1200,
   height: 630,
-  alt: "किसान मित्र भरती परीक्षा 2026 — महाराष्ट्र के 6 राजस्व मंडलों में 452 अधिकारी पद",
+  alt: "किसान साथी भरती परीक्षा 2026 — महाराष्ट्र के 6 राजस्व मंडलों में 452 अधिकारी पद",
   type: "image/jpeg",
 };
 
@@ -21,20 +21,20 @@ const siteDescription =
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Kisan Mitra Bharti Pariksha 2026 — Apne gaon ka officer bano",
+  title: "Kisan Sathi Bharti Pariksha 2026 — Apne gaon ka officer bano",
   description: siteDescription,
   openGraph: {
-    title: "Kisan Mitra Bharti Pariksha 2026",
+    title: "Kisan Sathi Bharti Pariksha 2026",
     description: siteDescription,
     url: siteUrl,
-    siteName: "Kisan Mitra",
+    siteName: "Kisan Sathi",
     locale: "hi_IN",
     type: "website",
     images: [ogImage],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kisan Mitra Bharti Pariksha 2026",
+    title: "Kisan Sathi Bharti Pariksha 2026",
     description: siteDescription,
     images: [ogImagePath],
   },

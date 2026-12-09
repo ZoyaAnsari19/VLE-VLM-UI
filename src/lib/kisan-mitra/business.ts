@@ -62,31 +62,31 @@ export const LEGAL_PAGES = {
     path: routes.privacy(),
     title: "Privacy Policy",
     description:
-      "How Kisan Mitra collects, uses, stores and protects your personal data, your rights under the DPDP Act 2023, and how to reach our Grievance Officer.",
+      `How ${BUSINESS.appName} collects, uses, stores and protects your personal data, your rights under the DPDP Act 2023, and how to reach our Grievance Officer.`,
   },
   terms: {
     path: routes.terms(),
     title: "Terms & Conditions",
     description:
-      "The terms that apply when you register, apply for exams, pay fees or buy study material on Kisan Mitra, including eligibility, fees, payments and liability.",
+      `The terms that apply when you register, apply for exams, pay fees or buy study material on ${BUSINESS.appName}, including eligibility, fees, payments and liability.`,
   },
   refund: {
     path: routes.refund(),
     title: "Cancellation & Refund Policy",
     description:
-      "When Kisan Mitra form fees and digital study material can be cancelled or refunded, how long refunds take and where to send a refund request.",
+      `When ${BUSINESS.appName} form fees and digital study material can be cancelled or refunded, how long refunds take and where to send a refund request.`,
   },
   shipping: {
     path: routes.shipping(),
     title: "Shipping & Delivery Policy",
     description:
-      "Kisan Mitra is fully digital: no physical shipping. Study material and application status are delivered in the app after payment is verified.",
+      `${BUSINESS.appName} is fully digital: no physical shipping. Study material and application status are delivered in the app after payment is verified.`,
   },
   contact: {
     path: routes.contact(),
     title: "Contact Us",
     description:
-      "Kisan Mitra business details, registered address, support email, phone, support hours and Grievance Officer contact.",
+      `${BUSINESS.appName} business details, registered address, support email, phone, support hours and Grievance Officer contact.`,
   },
 } as const satisfies Record<string, LegalPageMeta>;
 

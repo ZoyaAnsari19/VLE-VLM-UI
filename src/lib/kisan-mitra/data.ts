@@ -1,5 +1,5 @@
 // ============================================================
-// KISAN MITRA BHARTI PARIKSHA 2026 — DATA LAYER
+// KISAN SATHI BHARTI PARIKSHA 2026 — DATA LAYER
 // All content embedded. No external dependency.
 // ============================================================
 
@@ -629,7 +629,7 @@ export const FOOTER_ABOUT_STATS = [
 ];
 
 export const FOOTER_QUICK_LINKS = [
-  { label_hi: "Kisan Mitra ke baare mein", label_en: "About Kisan Mitra", label_mr: "किसान मित्र विषयी", href: "#mission" },
+  { label_hi: "Kisan Sathi ke baare mein", label_en: "About Kisan Sathi", label_mr: "किसान साथी विषयी", href: "#mission" },
   { label_hi: "Kaise kaam karta hai", label_en: "How It Works", label_mr: "हे कसे चालते", href: "/process" },
   { label_hi: "Saare Roles", label_en: "All Roles", label_mr: "सर्व पदे", href: "/roles" },
   { label_hi: "Departments", label_en: "Departments", label_mr: "विभाग", href: "/departments" },
@@ -651,7 +651,7 @@ export const FOOTER_SOCIAL = [
 ];
 
 export const FAQ = [
-  { q_hi: "Ye exam sarkari hai kya?", q_en: "Is this a government exam?", q_mr: "ही परीक्षा सरकारी आहे का?", a_hi: "Nahi. Kisan Mitra, Argus/RKF ka ek private rural-development program hai jo kisanon ko sarkari yojanaon se jodta hai. Selection poori tarah merit + AI-proctored hai.", a_en: "No. Kisan Mitra is a private rural-development program by Argus/RKF that connects farmers to government schemes. Selection is fully merit-based + AI-proctored.", a_mr: "नाही. किसान मित्र हा Argus/RKF चा एक खाजगी ग्रामीण-विकास कार्यक्रम आहे जो शेतकऱ्यांना सरकारी योजनांशी जोडतो. निवड पूर्णपणे गुणवत्तेवर आणि AI-देखरेखीखाली होते.", },
+  { q_hi: "Ye exam sarkari hai kya?", q_en: "Is this a government exam?", q_mr: "ही परीक्षा सरकारी आहे का?", a_hi: "Nahi. Kisan Sathi, Argus/RKF ka ek private rural-development program hai jo kisanon ko sarkari yojanaon se jodta hai. Selection poori tarah merit + AI-proctored hai.", a_en: "No. Kisan Sathi is a private rural-development program by Argus/RKF that connects farmers to government schemes. Selection is fully merit-based + AI-proctored.", a_mr: "नाही. किसान साथी हा Argus/RKF चा एक खाजगी ग्रामीण-विकास कार्यक्रम आहे जो शेतकऱ्यांना सरकारी योजनांशी जोडतो. निवड पूर्णपणे गुणवत्तेवर आणि AI-देखरेखीखाली होते.", },
   { q_hi: "Fee kitni hai?", q_en: "How much is the fee?", q_mr: "शुल्क किती आहे?", a_hi: "Gram Sevak ₹500, Krishi Adhikari ₹1,000. SC/ST/rural-girls/BPL ke liye waiver/concession.", a_en: "Gram Sevak ₹500, Krishi Adhikari ₹1,000. Waiver/concession for SC/ST/rural-girls/BPL.", a_mr: "ग्राम सेवक ₹500, कृषी अधिकारी ₹1,000. अनुसूचित जाती/जमाती, ग्रामीण मुली आणि दारिद्र्यरेषेखालील उमेदवारांना माफी/सवलत.", },
   { q_hi: "Salary kitni milegi?", q_en: "What is the salary?", q_mr: "पगार किती मिळेल?", a_hi: "Field Operations mein VLE ₹10,000, VLM ₹12,000, TEO ₹25,000, Division Level Officer ₹35,000, Divisional Director ₹50,000/month. Baaki departments mein ₹25,000 se ₹1,50,000/month tak — poori list Roles page par.", a_en: "In Field Operations: VLE ₹10,000, VLM ₹12,000, TEO ₹25,000, Division Level Officer ₹35,000, Divisional Director ₹50,000/month. Other departments range from ₹25,000 to ₹1,50,000/month — see the Roles page for the full list.", a_mr: "क्षेत्रीय कामकाजात VLE ₹10,000, VLM ₹12,000, TEO ₹25,000, विभाग स्तर अधिकारी ₹35,000, विभागीय संचालक ₹50,000 दरमहा. इतर विभागांत ₹25,000 ते ₹1,50,000 दरमहा — संपूर्ण यादी पदे पानावर.", },
   { q_hi: "Posting kahan hogi?", q_en: "Where will posting be?", q_mr: "नियुक्ती कुठे होईल?", a_hi: "Local-first — wherever possible apne ya paas ke gaon/cluster mein.", a_en: "Local-first — wherever possible in your own or nearby village/cluster.", a_mr: "स्थानिक-प्रथम — शक्य तिथे स्वतःच्या किंवा जवळच्या गावात/समूहात.", },

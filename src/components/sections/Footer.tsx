@@ -128,7 +128,7 @@ export function Footer() {
         </nav>
 
         <div className="footer-legal">
-          © 2026 Kisan Mitra Ecosystem · Argus / RKF Strategic Initiative · {t.footer_legal}
+          © 2026 Kisan Sathi Ecosystem · Argus / RKF Strategic Initiative · {t.footer_legal}
         </div>
       </div>
     </footer>
