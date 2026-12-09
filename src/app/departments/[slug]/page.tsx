@@ -20,12 +20,12 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params;
   const department = getDepartment(slug);
-  if (!department) return { title: "Department not found — Kisan Mitra" };
+  if (!department) return { title: "Department not found — Kisan Sathi" };
 
   const positions = getPositionsByDepartment(slug);
   const entry = positions[0];
   const top = positions[positions.length - 1];
-  const title = `${department.name_en} — ${positions.length} Positions | Kisan Mitra Bharti Pariksha 2026`;
+  const title = `${department.name_en} — ${positions.length} Positions | Kisan Sathi Bharti Pariksha 2026`;
   const description = `${department.description_en} ${positions.length} roles from ${entry?.title_en} (${entry?.salaryDisplay}/month) up to ${top?.title_en} (${top?.salaryDisplay}/month).`;
 
   return {

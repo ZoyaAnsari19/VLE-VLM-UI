@@ -64,7 +64,7 @@ export function Nav() {
       <nav className={`nav${scrolled ? " scrolled" : ""}`} id="nav">
         <div className="container nav-inner">
           <a href={homeAnchors.top} className="brand">
-            <Icon name="leaf" className="leaf" /> Kisan Mitra
+            <Icon name="leaf" className="leaf" /> Kisan Sathi
           </a>
           <div className="nav-links">
             {links.map((l) => (
@@ -92,7 +92,7 @@ export function Nav() {
       <div className={`drawer${drawerOpen ? " open" : ""}`} id="drawer">
         <div className="drawer-head">
           <a href={homeAnchors.top} className="brand" onClick={() => setDrawerOpen(false)}>
-            <Icon name="leaf" className="leaf" /> Kisan Mitra
+            <Icon name="leaf" className="leaf" /> Kisan Sathi
           </a>
           <button className="hamburger" aria-label="Close" onClick={() => setDrawerOpen(false)}>
             <Icon name="x" />

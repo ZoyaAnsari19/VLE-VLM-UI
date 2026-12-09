@@ -37,6 +37,10 @@ export function Hero() {
   return (
     <header className="hero" id="top">
       <div className="container">
+        <a href={APP_APK_URL} download className="btn btn-saffron hero-apk" rel="noopener">
+          <Icon name="download" />
+          {t.hero_cta3}
+        </a>
         <div className="hero-grid">
           <Reveal>
             <span className="eyebrow">
@@ -58,10 +62,6 @@ export function Hero() {
               <a href="#exams" className="btn btn-outline">
                 <Icon name="fileText" />
                 {t.hero_cta2}
-              </a>
-              <a href={APP_APK_URL} download className="btn btn-saffron" rel="noopener">
-                <Icon name="download" />
-                {t.hero_cta3}
               </a>
             </div>
           </Reveal>
